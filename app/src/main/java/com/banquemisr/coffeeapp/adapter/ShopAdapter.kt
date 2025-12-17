@@ -1,13 +1,17 @@
-package com.Way.submissionkokas.adapter
+package com.banquemisr.coffeeapp.adapter
 
+import android.graphics.BitmapFactory
+import android.util.Base64
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.findFragment
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.RecyclerView
-import com.yudhae.submissionkokas.R
-import com.yudhae.submissionkokas.databinding.ItemRowItemmenuBinding
+import com.banquemisr.coffeeapp.R
+import com.banquemisr.coffeeapp.databinding.ItemRowItemmenuBinding
+
+
 
 class ShopAdapter(private val listShops: ArrayList<ShopItem>) :
     RecyclerView.Adapter<ShopAdapter.ShopViewHolder>() {
@@ -29,17 +33,17 @@ class ShopAdapter(private val listShops: ArrayList<ShopItem>) :
         holder.binding.tvShopName.text = shop.name
         holder.binding.tvRating.text = "⭐ ${shop.rating}"
         holder.binding.tvDistance.text = "${shop.distance} км"
-        holder.binding.tvAvgPrice.text = "Средний чек: ${shop.avgPrice} ₸"
+        holder.binding.tvAvgPrice.text = "avarage: ${shop.avgPrice} ₸"
+
+
 
         holder.itemView.setOnClickListener {
-            // Находим контроллер навигации и переключаемся на фрагмент напитков
-            val navController = holder.itemView.findFragment<Fragment>().findNavController()
-
-            // Используй ID, который у тебя прописан в mobile_navigation.xml для напитков
-            // Судя по твоему коду MainActivity, это R.id.nav_minuman
+            val navController =
+                holder.itemView.findFragment<Fragment>().findNavController()
             navController.navigate(R.id.nav_minuman)
         }
     }
+
 
     override fun getItemCount(): Int = listShops.size
 }

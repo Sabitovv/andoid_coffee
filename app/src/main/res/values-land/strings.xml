@@ -1,47 +1,14 @@
 <resources>
     <string name="app_name">SubmissionKokas</string>
-    <string name="navigation_drawer_open">Open navigation drawer</string>
-    <string name="navigation_drawer_close">Close navigation drawer</string>
-    <string name="nav_header_title">Kokas (Kopilikasi)</string>
-    <string name="nav_header_subtitle">+628772210948</string>
-    <string name="nav_header_desc">Navigation header</string>
-    <string name="action_settings">Settings</string>
-    <string name="store_info_detail">Opsi layanan:\n Makan di tempat · Drive-through · Pesan antar\n
-        Alamat: Jalan Baru, Blk. Sawah, Kec. Kota Sigli, Kabupaten Pidie, Aceh 24114\n
-        Jam Buka : 08.00 WIB\n
-        Tutup pukul 01.00\n
-        Telepon: 0877-7221-0948\n</string>
 
     <string name="menu_home">Home</string>
-    <string name="menu_nav_minuman">Menu Minuman</string>
+    <string name="menu_nav_minuman">Menu</string>
     <string name="menu_nav_loginregister">Login/Register</string>
-    <string name="menu_list">List</string>
-    <string name="menu_grid">Grid</string>
-    <string name="call_us">Hubungi Kami</string>
-    <string name="contact_us_phone">+6287772210948</string>
 
-    <string name="nama_menu">Nama Menu</string>
-    <string name="menu_description">Deskripsi</string>
-    <string name="nama_item_menu">Pilihan Menu</string>
-    <string name="info_check_internet">ATTENTION !!, this app using connection internet. please activate.</string>
+    <string name="nama_menu">Menu</string>
+    <string name="menu_description">Description</string>
     <string name="info_check_connection">Info Check Connection</string>
-    <string name="menu_header_info">Menu Header Info</string>
-    <string name="menu_header_user">Menu Header User</string>
-    <string name="btn_ok">Ok</string>
-    <string name="menu_kopi">Menu Minuman</string>
-    <string name="menu_minuman">Menu Minuman</string>
-    <string name="menu_makanan">Menu Makanan</string>
     <string name="menu_login_register">Login/Register</string>
-    <string name="email">Email</string>
-    <string name="password">Password</string>
-    <string name="btn_login">Login</string>
-    <string name="info_register">Belum punya akun, daftar disini (Click)</string>
-    <string name="register">Register</string>
-    <string name="create_by">Yudha Elfransyah</string>
-    <string name="create_by_email">yudhae@gmail.com</string>
-    <string name="create_by_info">https://www.dicoding.com/users/yudhae/academies</string>
-    <string name="create_by_github">https://github.com/masbroustudio</string>
-    <string name="onpgress_menu_makanan">Maaf, Halaman Menu Makanan Belum Tersedia.</string>
 
 
     <string-array name="menu_coffee">
@@ -58,16 +25,29 @@
     </string-array>
 
     <string-array name="menu_coffee_desc">
-        <item>Black coffee is as simple as it gets with ground coffee beans steeped in hot water, served warm. And if you want to sound fancy, you can call black coffee by its proper name: cafe noir.</item>
-        <item>As the most popular coffee drink out there, the latte is comprised of a shot of espresso and steamed milk with just a touch of foam. It can be ordered plain or with a flavor shot of anything from vanilla to pumpkin spice.</item>
-        <item>Cappuccino is a latte made with more foam than steamed milk, often with a sprinkle of cocoa powder or cinnamon on top. Sometimes you can find variations that use cream instead of milk or ones that throw in flavor shot, as well.</item>
-        <item>With a similar flavor to black coffee, the americano consists of an espresso shot diluted in hot water.</item>
-        <item>An espresso shot can be served solo or used as the foundation of most coffee drinks, like lattes and macchiatos.</item>
-        <item>A double shot of espresso, the doppio is perfect for putting extra pep in your step.</item>
-        <item>The macchiato is another espresso-based drink that has a small amount of foam on top. It’s the happy medium between a cappuccino and a doppio.</item>
-        <item>The affogato is an excuse to enjoy a scoop of ice cream any time of day (and any time of year in my opinion). Served with a scoop of ice cream and a shot of espresso, or two.</item>
-        <item>Like yin and yang, a cortado is the perfect balance of espresso and warm steamed milk. The milk is used to cut back on the espresso’s acidity.</item>
-        <item>Named after those pesky midnight flights, a red eye can cure any tiresome morning. A full cup of hot coffee with an espresso shot mixed in, this will definitely get your heart racing.</item>
+        <item>Coffe: 18g | water: 200ml | Sugar: 0g</item>
+        <item>Coffe: 18g | milk: 150ml | Sugar: 5g</item>
+        <item>Coffe: 18g | milk: 100ml | Sugar: 5g</item>
+        <item>Coffe: 18g | water: 120ml | Sugar: 0g</item>
+        <item>Coffe: 9g | water: 30ml | Sugar: 0g</item>
+        <item>Coffe: 18g | water: 60ml | Sugar: 0g</item>
+        <item>Coffe: 9g | milk: 15ml | Sugar: 0g</item>
+        <item>Coffe: 9g | iceCream: 50g | Sugar: 10g</item>
+        <item>Coffe: 18g | milk: 30ml | Sugar: 0g</item>
+        <item>Coffe: 25g | water: 250ml | Sugar: 0g</item>
+    </string-array>
+
+    <string-array name="data_price">
+        <item>$ 3.50</item>
+        <item>$ 4.00</item>
+        <item>$ 2.50</item>
+        <item>$ 3.00</item>
+        <item>$ 2.00</item>
+        <item>$ 3.00</item>
+        <item>$ 3.20</item>
+        <item>$ 5.00</item>
+        <item>$ 3.50</item>
+        <item>$ 4.50</item>
     </string-array>
 
     <string-array name="data_photo">

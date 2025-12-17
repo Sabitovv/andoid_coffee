@@ -1,4 +1,4 @@
-package com.Way.submissionkokas.data.api
+package com.banquemisr.coffeeapp.data.api
 
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory

@@ -1,8 +1,7 @@
-package com.Way.submissionkokas
+package com.banquemisr.coffeeapp
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import com.yudhae.submissionkokas.R
 
 class AboutPageActivity : AppCompatActivity() {
     override fun onSupportNavigateUp(): Boolean {

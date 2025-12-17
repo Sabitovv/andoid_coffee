@@ -1,4 +1,4 @@
-package com.Way.submissionkokas.adapter
+package com.banquemisr.coffeeapp.adapter
 
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize

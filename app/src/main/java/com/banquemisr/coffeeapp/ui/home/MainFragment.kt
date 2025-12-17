@@ -1,4 +1,4 @@
-package com.Way.submissionkokas.ui.home
+package com.banquemisr.coffeeapp.ui.home
 
 import android.content.Context
 import android.content.Intent
@@ -8,10 +8,10 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.Way.submissionkokas.DetailActivity
-import com.Way.submissionkokas.adapter.CoffeeItem
-import com.Way.submissionkokas.adapter.CoffeeAdapter
-import com.yudhae.submissionkokas.databinding.FragmentHomeBinding
+import com.banquemisr.coffeeapp.DetailActivity
+import com.banquemisr.coffeeapp.adapter.CoffeeAdapter
+import com.banquemisr.coffeeapp.adapter.CoffeeItem
+import com.banquemisr.coffeeapp.databinding.FragmentHomeBinding
 import org.koin.androidx.viewmodel.ext.android.viewModel
 
 class MainFragment : Fragment() {
@@ -30,19 +30,18 @@ class MainFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        setupRecyclerView() // Настраиваем список один раз
+        setupRecyclerView()
         setupObservers()
 
-        homeViewModel.fetchCoffeeFromApi() // Загружаем данные
+        homeViewModel.fetchCoffeeFromApi()
     }
 
     private fun setupRecyclerView() {
-        // 2. Инициализируем адаптер с пустым списком
         coffeeAdapter = CoffeeAdapter(arrayListOf())
         binding.rvHeroes.apply {
             adapter = coffeeAdapter
             layoutManager = LinearLayoutManager(context)
-            setHasFixedSize(true) // Помогает производительности
+            setHasFixedSize(true)
         }
 
         coffeeAdapter.setOnItemClickCallback(object : CoffeeAdapter.OnItemClickCallback {
@@ -53,7 +52,6 @@ class MainFragment : Fragment() {
     }
 
     private fun setupObservers() {
-        // Наблюдаем за приветственным текстом
         homeViewModel.text.observe(viewLifecycleOwner) {
             binding.textHome.text = it
         }
@@ -64,7 +62,6 @@ class MainFragment : Fragment() {
             }
         }
 
-        // Наблюдаем за состоянием пользователя
         homeViewModel.userEmail.observe(viewLifecycleOwner) { email ->
             if (email != null) {
                 binding.homeProfileLayout.visibility = View.VISIBLE

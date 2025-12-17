@@ -1,4 +1,4 @@
-package com.Way.submissionkokas
+package com.banquemisr.coffeeapp
 
 import android.os.Bundle
 import android.view.Menu
@@ -8,8 +8,8 @@ import android.widget.ImageView
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import com.banquemisr.coffeeapp.R
 import com.bumptech.glide.Glide
-import com.yudhae.submissionkokas.R
 
 class DetailActivity : AppCompatActivity() {
 

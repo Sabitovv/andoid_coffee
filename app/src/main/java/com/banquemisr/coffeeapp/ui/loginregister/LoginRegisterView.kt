@@ -1,4 +1,4 @@
-package com.Way.submissionkokas.ui.loginregister
+package com.banquemisr.coffeeapp.ui.loginregister
 
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData

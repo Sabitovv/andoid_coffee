@@ -1,4 +1,4 @@
-package com.Way.submissionkokas.ui.menu
+package com.banquemisr.coffeeapp.ui.menu
 
 import android.content.Intent
 import android.os.Bundle
@@ -11,11 +11,11 @@ import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.Way.submissionkokas.DetailActivity
-import com.Way.submissionkokas.adapter.CoffeeItem
-import com.Way.submissionkokas.adapter.CoffeeAdapter
-import com.yudhae.submissionkokas.R
-import com.yudhae.submissionkokas.databinding.FragmentMinumanBinding
+import com.banquemisr.coffeeapp.DetailActivity
+import com.banquemisr.coffeeapp.R
+import com.banquemisr.coffeeapp.adapter.CoffeeAdapter
+import com.banquemisr.coffeeapp.adapter.CoffeeItem
+import com.banquemisr.coffeeapp.databinding.FragmentMinumanBinding
 
 class MenuFragment : Fragment() {
     private var _binding: FragmentMinumanBinding? = null

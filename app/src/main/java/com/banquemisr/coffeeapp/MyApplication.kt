@@ -1,7 +1,7 @@
-package com.Way.submissionkokas
+package com.banquemisr.coffeeapp
 
 import android.app.Application
-import com.Way.submissionkokas.di.appModules
+import com.banquemisr.coffeeapp.di.appModules
 import org.koin.android.ext.koin.androidContext
 import org.koin.core.context.startKoin
 

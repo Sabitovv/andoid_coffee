@@ -1,4 +1,4 @@
-package com.Way.submissionkokas.ui.menu
+package com.banquemisr.coffeeapp.ui.menu
 
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData

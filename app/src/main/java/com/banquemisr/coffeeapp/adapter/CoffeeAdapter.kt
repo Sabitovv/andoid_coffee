@@ -1,10 +1,10 @@
-package com.Way.submissionkokas.adapter
+package com.banquemisr.coffeeapp.adapter
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
+import com.banquemisr.coffeeapp.databinding.ItemRowItemmenuBinding
 import com.bumptech.glide.Glide
-import com.yudhae.submissionkokas.databinding.ItemRowItemmenuBinding
 
 class CoffeeAdapter(private val listCoffee: ArrayList<CoffeeItem>) :
     RecyclerView.Adapter<CoffeeAdapter.ListViewHolder>() {

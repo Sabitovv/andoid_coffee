@@ -1,7 +1,8 @@
-package com.Way.submissionkokas.data
+package com.banquemisr.coffeeapp.data
 
-import com.Way.submissionkokas.adapter.CoffeeItem
-import com.Way.submissionkokas.data.api.CoffeeApiService
+
+import com.banquemisr.coffeeapp.adapter.CoffeeItem
+import com.banquemisr.coffeeapp.data.api.CoffeeApiService
 
 class CoffeeRepository(private val apiService: CoffeeApiService) {
     suspend fun getRemoteCoffee(): List<CoffeeItem> {

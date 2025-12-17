@@ -7,25 +7,25 @@
 
     <fragment
         android:id="@+id/nav_home"
-        android:name="com.yudhae.submissionkokas.ui.home.HomeFragment"
+        android:name="com.banquemisr.coffeeapp.ui.home.MainFragment"
         android:label="@string/menu_home"
         tools:layout="@layout/fragment_home" />
 
     <fragment
         android:id="@+id/nav_minuman"
-        android:name="com.yudhae.submissionkokas.ui.minuman.MinumanFragment"
+        android:name="com.banquemisr.coffeeapp.ui.menu.MenuFragment"
         android:label="@string/menu_nav_minuman"
         tools:layout="@layout/fragment_minuman" />
 
     <fragment
-        android:id="@+id/nav_makanan"
-        android:name="com.yudhae.submissionkokas.ui.makanan.MakananFragment"
-        android:label="@string/menu_makanan"
-        tools:layout="@layout/fragment_makanan" />
+        android:id="@+id/nav_locations"
+        android:name="com.banquemisr.coffeeapp.ui.locations.LocationsFragment"
+        android:label="Locations"
+        tools:layout="@layout/fragment_locations" />
 
     <fragment
         android:id="@+id/nav_login_register"
-        android:name="com.yudhae.submissionkokas.ui.loginregister.LoginRegisterFragment"
+        android:name="com.banquemisr.coffeeapp.ui.loginregister.LoginRegisterFragment"
         android:label="@string/menu_nav_loginregister"
         tools:layout="@layout/fragment_login_register" />
 </navigation>

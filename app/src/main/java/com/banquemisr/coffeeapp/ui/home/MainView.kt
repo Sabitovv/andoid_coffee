@@ -1,11 +1,11 @@
-package com.Way.submissionkokas.ui.home
+package com.banquemisr.coffeeapp.ui.home
 
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.Way.submissionkokas.adapter.CoffeeItem
-import com.Way.submissionkokas.data.CoffeeRepository
+import com.banquemisr.coffeeapp.adapter.CoffeeItem
+import com.banquemisr.coffeeapp.data.CoffeeRepository
 import kotlinx.coroutines.launch
 
 class MainView(private val repository: CoffeeRepository) : ViewModel() {

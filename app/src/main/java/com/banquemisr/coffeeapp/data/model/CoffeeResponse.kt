@@ -1,4 +1,4 @@
-package com.Way.submissionkokas.data.model
+package com.banquemisr.coffeeapp.data.model
 
 data class CoffeeResponse(
     val title: String,

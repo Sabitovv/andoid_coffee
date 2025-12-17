@@ -1,4 +1,4 @@
-package com.Way.submissionkokas
+package com.banquemisr.coffeeapp
 
 import android.content.Context
 import android.content.SharedPreferences
@@ -14,9 +14,9 @@ import androidx.navigation.ui.AppBarConfiguration
 import androidx.navigation.ui.navigateUp
 import androidx.navigation.ui.setupActionBarWithNavController
 import androidx.navigation.ui.setupWithNavController
+import com.banquemisr.coffeeapp.R
+import com.banquemisr.coffeeapp.databinding.ActivityMainBinding
 import com.google.android.material.navigation.NavigationView
-import com.yudhae.submissionkokas.R
-import com.yudhae.submissionkokas.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
 

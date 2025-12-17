@@ -1,4 +1,4 @@
-package com.Way.submissionkokas.adapter
+package com.banquemisr.coffeeapp.adapter
 
 data class ShopItem(
     val id: String,
@@ -6,6 +6,6 @@ data class ShopItem(
     val rating: Double,
     val distance: Double,
     val avgPrice: Int,
-    val photo: String,
+    val imageBase64: String,
     val locationName: String
 )

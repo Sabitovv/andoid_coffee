@@ -1,8 +1,8 @@
-package com.Way.submissionkokas.di
+package com.banquemisr.coffeeapp.di
 
-import com.Way.submissionkokas.data.CoffeeRepository
-import com.Way.submissionkokas.data.api.RetrofitInstance
-import com.Way.submissionkokas.ui.home.MainView
+import com.banquemisr.coffeeapp.data.CoffeeRepository
+import com.banquemisr.coffeeapp.data.api.RetrofitInstance
+import com.banquemisr.coffeeapp.ui.home.MainView
 import org.koin.androidx.viewmodel.dsl.viewModel
 import org.koin.dsl.module
 
